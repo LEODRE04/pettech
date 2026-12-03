@@ -158,12 +158,6 @@ button{font:inherit;color:inherit}
 .faq details[open] summary svg{transform:rotate(180deg)}
 .faq details p{padding:0 4px 22px;color:var(--muted);max-width:62ch}
 
-/* store */
-#tienda{padding-top:0}
-.store{background:var(--surface);border-radius:32px;overflow:hidden;display:grid;grid-template-columns:1fr 1.2fr}
-.store__info{padding:clamp(28px,5vw,64px);display:flex;flex-direction:column;gap:16px;align-items:flex-start;justify-content:center}
-.store__info p{color:var(--muted);font-size:18px;margin-bottom:8px}
-.store__map{width:100%;height:100%;min-height:340px;border:0;display:block}
 
 /* footer */
 .footer{border-top:1px solid var(--line);background:var(--surface)}
@@ -227,10 +221,9 @@ button{font:inherit;color:inherit}
   .nav.open{display:flex}
   .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
   .nav a:last-child{border-bottom:0}
-  .feature,.how,.store,.faq__in{grid-template-columns:minmax(0,1fr)}
+  .feature,.how,.faq__in{grid-template-columns:minmax(0,1fr)}
   .feature__media{min-height:0;aspect-ratio:4/3}
   .band__in{grid-template-columns:minmax(0,1fr);gap:28px}
-  .store__map{min-height:280px}
 }
 @media (max-width:640px){
   body{font-size:16px}
