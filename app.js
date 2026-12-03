@@ -282,6 +282,7 @@
 
   $$('[data-open-cart]').forEach(function (b) {
     b.addEventListener('click', function () {
+      toastEl.classList.remove('show');
       if (typeof dialog.showModal === 'function') dialog.showModal(); else dialog.setAttribute('open', '');
     });
   });
